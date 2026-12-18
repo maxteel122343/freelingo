@@ -1,6 +1,10 @@
 <div align="center">
 
-# FreeLingo
+# FreeLingo → Chispa Fork
+
+> **This is a customized fork for the Chispa roast language tutor.**
+>
+> **See [CHISPA_CUSTOMIZATION.md](CHISPA_CUSTOMIZATION.md) for the exact changes the coding agent must implement** (LLM swap, roast prompt, light ultra-minimal UI, memory layer, and simplified flow).
 
 [![Hosted](https://img.shields.io/badge/hosted%20service-available-green?style=flat-square)](https://freelingo.app)
 [![License](https://img.shields.io/badge/license-AGPL%20v3-blue?style=flat-square)](LICENSE)
@@ -377,26 +381,4 @@ provider contracts.
 
 ## Development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md) for the repository-local toolchain and validation workflow on
-macOS and glibc-based Linux. It covers setup, focused tests, static checks, and environment recreation.
-
-## Contributing
-
-Bug reports, feature suggestions, documentation improvements, and code contributions are welcome.
-
-- [Contribution guide](CONTRIBUTING.md) — read before opening an issue or pull request.
-- [Code of conduct](CODE_OF_CONDUCT.md) — community expectations.
-
-By opening a pull request you accept the [Contributor License Agreement](CONTRIBUTOR_LICENSE_AGREEMENT.md).
-
-## License
-
-Distributed under the [GNU Affero General Public License v3](LICENSE).
-
-Organisations that need to deploy FreeLingo without the AGPL's copyleft obligations can obtain a
-**commercial licence**. See [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md) or
-[get in touch](https://freelingo.app) via the contact form.
-
-## Author
-
-© 2026 **Arturo Carretero Calvo** · [@artcc](https://github.com/artcc)
+See [DEVELOPMENT.md](DEVELOPMENT.md) for the repository-local toolchain and validation.
