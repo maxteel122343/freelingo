@@ -4,6 +4,20 @@ This is a fork of FreeLingo being transformed into **Chispa** — a voice-first 
 
 **Goal of the interface:** Ultra-minimal, light theme, open the app and immediately talk. The mascot is centered, one big "Hold to Speak" button, almost no other UI elements on the main screen.
 
+## Deferred features (moved to another repo)
+
+To keep the file count low for AI Studio, the following features were moved to **https://github.com/maxteel122343/chispa-deferred**:
+
+- Grammar library / Phrasebook
+- Games (Error Detective, Sentence Order, Vocabulary Pairs)
+- Role-plays / Situations
+- Blender 3D assets
+- Docs site
+- Heavy specs, changelog, and full message catalogs
+- Admin analytics & marketing
+
+**Do not re-implement these in the first pass.** Focus only on the core changes below. Re-integrate later from the deferred repo once the MVP works.
+
 ## Required Changes (do these)
 
 ### 1. Swap the LLM
@@ -67,4 +81,4 @@ This is a fork of FreeLingo being transformed into **Chispa** — a voice-first 
 
 ---
 
-**For the coding agent:** Implement the changes above. Prefer small, clear diffs. Update relevant specs or create new ones under `specs/` if needed. After code changes, the remaining issues will be flagged by the compiler / type checker / tests.
+**For the coding agent:** Implement the changes above. Prefer small, clear diffs. The deferred features live in the other repo and should be ignored for now. After code changes, the remaining issues will be flagged by the compiler / type checker / tests.
