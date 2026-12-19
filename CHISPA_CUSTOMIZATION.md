@@ -4,9 +4,9 @@ This is a fork of FreeLingo being transformed into **Chispa** — a voice-first 
 
 **Goal of the interface:** Ultra-minimal, light theme, open the app and immediately talk. The mascot is centered, one big "Hold to Speak" button, almost no other UI elements on the main screen.
 
-## Note about moved features
+## Reference for later features
 
-Some non-core assets and documentation were moved to https://github.com/maxteel122343/chispa-deferred to reduce file count:
+Some supporting features and assets were moved to https://github.com/maxteel122343/chispa-deferred to keep this repo lighter for the first pass:
 
 - Grammar library / Phrasebook
 - Games (Error Detective, Sentence Order, Vocabulary Pairs)
@@ -16,7 +16,7 @@ Some non-core assets and documentation were moved to https://github.com/maxteel1
 - Heavy specs, changelog, and full message catalogs
 - Admin analytics & marketing
 
-These are out of scope for the first pass. Do not spend time re-implementing them now, but also do not delete or strip existing code that is still present in this repo. Leave unused modules alone if they don't block the core changes below.
+These are available for consultation later. The user will upload relevant files manually when needed and ask for integration (especially for the Android version). For now, focus on the core changes below and leave existing code intact.
 
 ## Required Changes (do these)
 
@@ -81,4 +81,4 @@ These are out of scope for the first pass. Do not spend time re-implementing the
 
 ---
 
-**For the coding agent:** Implement the required changes above. Prefer small, clear diffs. Do not delete existing modules that are not listed as required. After code changes, the remaining issues will be flagged by the compiler / type checker / tests.
+**For the coding agent:** Implement the required changes above. Prefer small, clear diffs. Do not delete existing modules that are not listed as required. The deferred repo is only a reference for later manual integration. After code changes, the remaining issues will be flagged by the compiler / type checker / tests.
